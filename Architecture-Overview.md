@@ -21,3 +21,13 @@ In order to manage the content, like courses, etc and the lottery result (Which 
 
 ## Mobile Client (User Interface)
 The mobile client should be a cross platform (Both Android and iOS) application where the stundents select their wanted courses in english.
+
+# Improve this page by adding your opinion below!
+
+_<PLEASE FILL ME WITH CONTENT!>_
+
+# Changelog
+
+| Date | Editor | What has been edited? |
+| --- | --- | --- |
+| 27.03.2018 | Benjamin Eder | Created the page. |
